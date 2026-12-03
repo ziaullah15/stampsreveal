@@ -1,0 +1,28 @@
+{
+  "name": "Mauritius 1847 \"Post Office\" 2d Deep Blue FR+ 15 #19/24",
+  "description": "The Mauritius \"Post Office\" stamps are the holy grail of philately. Issued in 1847, only 500 of each were printed by hand from a single copper plate, and just 27 are known to survive today. This collection reimagines that legacy as 400 digital editions. Each is assigned a grade from Poor 5 to Gem 100, mirroring the real survivors. Most bear the wear of almost two centuries. A handful are pristine. Every edition is one of the two original stamps: the orange-red One Penny or the deep blue Two Pence. The One Penny is three times rarer, just as it is in real life. Among the 400 are 20 Black Holo editions, each redeemable for a cased physical slab. The \"Post Office\" stamps, reimagined. 400 editions. 20 grades. 20 holographic redemptions.",
+  "image": "ipfs://bafybeifsaydz7sobqulgqyu7ye5kptq2fqiideocrkrmia32akdg4axs6m/Blue_15_front_4096.webp",
+  "animation_url": "ipfs://bafybeib6ky2pkipbjmfwfojvedw7h2rrabuu7oy3ssng3wthtpgwh2efea/Blue_15.glb",
+  "attributes": [
+    {
+      "trait_type": "Stamp",
+      "value": "Blue 2d"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "FR+ 15"
+    },
+    {
+      "trait_type": "Condition",
+      "value": "Fair+"
+    },
+    {
+      "trait_type": "Physical",
+      "value": "No"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "#342/400"
+    }
+  ]
+}
